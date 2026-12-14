@@ -30,6 +30,14 @@ const selectedWork: SelectedWorkItem[] = [
   },
   {
     year: '2026',
+    category: 'Media / Visual Experience',
+    title: 'Fourth Frame Media',
+    description: 'Shaping the visual experience of a digital entertainment brand after its rebrand from Guava TV: a new identity, a thumbnail system built around how audiences choose what to watch, and design decisions informed by click-through and retention data.',
+    href: '/projects/fourth-frame-media',
+    image: '/images/fourth-frame/mvnm-hero.jpg',
+  },
+  {
+    year: '2026',
     category: 'B2B / Product Design',
     title: 'Kinitech Engineering',
     description: 'A real client engagement: restructuring a structural engineering firm’s single-page website into a five-destination experience built around service clarity, credibility, and inquiry.',
